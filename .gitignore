@@ -206,6 +206,12 @@ dist
 
 ### Nix ###
 .direnv/
+result
+result-*
+
+### Project ###
+bin/
+web/dist/
 
 # End of https://www.toptal.com/developers/gitignore/api/go,node,linux,visualstudiocode,dotenv
 
